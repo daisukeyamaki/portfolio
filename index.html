@@ -132,48 +132,12 @@
 
 <section id="about"
          class="section">
-
+    
     <div class="container">
-        <h2>
-            About
-        </h2>
-        <h3>
-            Engineering
-        </h3>
 
-        <p>
-
-            生成AI・機械学習・RAG・AIエージェントなどの技術を対象に、技術調査からPoC、システム設計、実装、評価まで幅広く取り組んでいます。
-
-            数学とAIエンジニアリング、そしてビジネスの橋渡しを通じて、信頼性・解釈可能性・実用性を重視したAIシステムの構築を目指しています。
-
-        </p>
-        <a href="#works">
-            [View Works]
-        </a>
-
-        <h4>
-            Inductive Bias
-        </h4>
-
-        <p>
-            機械学習における帰納バイアスを、数理モデルを通じて明示的に組み込むことに関心があります。
-
-            帰納バイアス（Inductive Bias）とは、学習データだけでは一意に決定できない問題に対して、モデルがどのような規則性や解を選択するかを方向づける、あらかじめ与えられた仮定や構造のことです。
-
-            機械学習では、データから規則性を学習する一方で、限られた学習データからは複数の解釈や予測が成立する場合があります。対象となる現象について既知の数学的構造や制約をモデルに組み込むことで、学習結果の探索空間を適切に制約し、以下のようなデータだけに依存しないハイブリッドモデルを構築することを目指しています。
-        </p>
-        <p><strong><u>Stochastic Data-Driven Differential Equations</u></strong> <a href="#sd3e"> [Reference : Work]</a></p>       
-        $$
-            dS_t^{AI} = S_t^{AI} \bigg(\frac{\mu_T^{AI}(F)}{T}dt + \frac{\sigma_T^{AI}(F)}{\sqrt{T}}dW_t\bigg)
-        $$
-        <br>
-        <p><strong><u>Data-Driven Probability Measures</u></strong> <a href="#ddpv"> [Reference : Work]</a></p> 
-        $$
-            \mathbb{P}^{AI}(X=1|F,K) = \frac{\sum_{j=1}^{K}j\cdot\mathbb{P}\bigg(\overline{Z}^K(F)=\frac{j}{K}\bigg)}{K\cdot\sum_{j=1}^K\mathbb{P}\bigg(\overline{Z}^K(F)=\frac{j}{K}\bigg)}
-        $$
         
-        <h4>AI Agent</h4>
+        
+        <h3>AI Agent</h3>
 
         <p>
             AIエージェントを、LLMによる単なる対話システムではなく、環境から情報を取得し、状況を判断し、ツールを選択・実行しながら目的に応じて行動する意思決定システムとして捉えています。
@@ -289,37 +253,80 @@ A3 --&gt; A5
 A4 --&gt; A5
 A5 --&gt; A1
 </pre>
-    </div>
-  </div>
+</div>
+</div>
 
 </div>
     </div>
         
         <h3>
-            Research
+            Inductive Bias
         </h3>
 
-        <h4>
-            Mathematics
-        </h4>
+        <p>
+            機械学習における帰納バイアスを、数理モデルを通じて明示的に組み込むことに関心があります。
+
+            帰納バイアス（Inductive Bias）とは、学習データだけでは一意に決定できない問題に対して、モデルがどのような規則性や解を選択するかを方向づける、あらかじめ与えられた仮定や構造のことです。
+
+            機械学習では、データから規則性を学習する一方で、限られた学習データからは複数の解釈や予測が成立する場合があります。対象となる現象について既知の数学的構造や制約をモデルに組み込むことで、学習結果の探索空間を適切に制約し、以下のようなデータだけに依存しないハイブリッドモデルを構築することを目指しています。
+        </p>
+        <p><strong><u>Stochastic Data-Driven Differential Equations</u></strong> <a href="#sd3e"> [Reference : Work]</a></p>       
+        $$
+            dS_t^{AI} = S_t^{AI} \bigg(\frac{\mu_T^{AI}(F)}{T}dt + \frac{\sigma_T^{AI}(F)}{\sqrt{T}}dW_t\bigg)
+        $$
+        <br>
+        <p><strong><u>Data-Driven Probability Measures</u></strong> <a href="#ddpv"> [Reference : Work]</a></p> 
+        $$
+            \mathbb{P}^{AI}(X=1|F,K) = \frac{\sum_{j=1}^{K}j\cdot\mathbb{P}\bigg(\overline{Z}^K(F)=\frac{j}{K}\bigg)}{K\cdot\sum_{j=1}^K\mathbb{P}\bigg(\overline{Z}^K(F)=\frac{j}{K}\bigg)}
+        $$
+        
+
+        <h3>
+            AI for Mathematics (AI4Math)
+        </h3>
 
         <p>
-
             研究テーマは、リーマン面上の離散構造です。
 
             リーマン面は、局所的には複素平面と同じ構造を持つ曲面であり、複素解析学の重要な研究対象です。私は、リーマン面を三角形分割などの離散構造によって近似・表現し、その幾何学的・解析的性質を数学的に研究しています。
 
             具体的には、離散微分幾何学や組合せ論的ホッジ理論の観点から、リーマン面上の微分形式や周期行列などの不変量を対象に、連続的な理論との関係や近似の収束性を考察しています。
-            
-
         </p>
-        <a href="#Publication">
-            [View Papers]
-        </a>
 
-        <h4>
+        <br>
+
+
+        <p>
+            上の研究を土台として、AI を数学的構造の発見と検証を支援する道具として使う AI for Mathematics にも取り組んでいます。
+
+            AI が示す着想は、そのままでは正しさが保証されません。そこで、着想を数学の言葉で書き下し、専門家である私自身が証明の一つひとつを検証します。この検証は、結果の正しさを確かめるだけでなく、AI の着想がなぜ成り立つのかを自分の言葉で理解し直す作業にもなっており、数学的な理解を深める機会として位置づけています。同時に、何を AI が提案し、何を私が検証したのかを分けて記録することを重視しています。
+        </p>
+       
+        <p><strong><u>Rayleigh Quotients of Holomorphic Cochains</u></strong> <a href="pdf/rayleigh-quotients-of-holomorphic-cochains-v2.pdf"> [Reference : Preprint]</a></p>
+        <p>
+        具体例として、上記の論文の改訂では、三角形分割のメッシュ幅 $\eta$ を 0 に近づけたときの、以下の正則 1 コチェインの Rayleigh 商$\rho_{i\bigstar}$の収束の速さを改善しました。
+        </p>
+        $$
+            \rho_{i\bigstar}(\sigma_j) = \frac{\langle i\bigstar\sigma_j,\sigma_j\rangle_C}{\langle\sigma_j,\sigma_j\rangle_C}
+        $$
+        <p>
+            旧版の証明は Cauchy–Schwarz の不等式を用いており、本来は 2 次の量である $1-\rho_{i\bigstar}(\sigma_j)$ を 1 次の量で評価していました。この損失を AI が指摘し、別証明を提案しました。その詳細は AI と対話しながら私が詰め、収束のオーダーを線形から 2 乗に改善しました。
+        </p>
+        $$
+            \underbrace{\big|\rho_{i\bigstar}(\sigma_j^n)-1\big| = O\big(\eta(K_n)\big)}_{\text{Cauchy–Schwarz(旧版)}}
+            \quad\Longrightarrow\quad
+            \underbrace{\big|\rho_{i\bigstar}(\sigma_j^n)-1\big| = O\big(\eta(K_n)^2\big)}_{\text{厳密な恒等式(新版)}}
+        $$
+        <br>
+        
+        <p><strong><u>Formal Verification in Lean 4</u></strong></p>
+        <p>
+            上の改良評価のうち、解析的な事実を仮定として明示したうえで、そこから 2 乗のオーダーを導く代数的な帰着部分を Lean 4 で形式検証しました。解析的な事実(Poincaré 双対性や Wilson の評価など)自体は形式化の対象外であり、検証の範囲を明確に区別して記録しています。
+        </p>
+        
+        <h3>
             Applied Mathematics
-        </h4>
+        </h3>
 
         <p>
             応用数学の分野では、MOTでの研究を通じて、金融工学・数理ファイナンスに取り組みました。
@@ -737,7 +744,7 @@ A5 --&gt; A1
                 </h3>
 
                 <h4>
-                     Kodai Mathematical Journal 39(2): 297-31 <br>
+                    Proc. Japan Acad. Ser. A Math. Sci. 90(2): 37-42  <br>
                     
                     <a href="https://www.jstage.jst.go.jp/article/kodaimath/39/2/39_297/_article/-char/ja/"
                         class="project-link">
@@ -789,8 +796,8 @@ A5 --&gt; A1
                 <h4>
                     Zenodo / Preprint 
                     <p>
-                        DOI: 10.5281/zenodo.22638782
-                        <a href="pdf/rayleigh-quotients-of-holomorphic-cochains.pdf"
+                        DOI: 10.5281/zenodo.25123975
+                        <a href="pdf/rayleigh-quotients-of-holomorphic-cochains-v2.pdf"
                             class="project-link">
                             [View Paper]
                         </a>
