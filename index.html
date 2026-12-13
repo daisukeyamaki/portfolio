@@ -794,7 +794,7 @@ A5 --&gt; A1
                     Rayleigh quotients of holomorphic cochains
                 </h3>
                 <h4>
-                    Zenodo / Preprint 
+                    Zenodo / Preprint (v2)
                     <p>
                         DOI: 10.5281/zenodo.25123975
                         <a href="pdf/rayleigh-quotients-of-holomorphic-cochains-v2.pdf"
@@ -805,13 +805,31 @@ A5 --&gt; A1
                 </h4>
 
 
-                <p>
+                 <p>
 
-                組合せ論的Hodgeスター作用素に関連するレイリー商
+                三角形分割されたリーマン面上で、組合せ論的Hodgeスター作用素に関連するレイリー商
                 $$
                     \rho_{i\bigstar}(\sigma_j) = \frac{\langle i \bigstar \sigma_j, \sigma_j\rangle_C}{\langle \sigma_j, \sigma_j\rangle_C}
-                $$                
-                を用いて、メッシュサイズが0に近づくにつれて、正則1コチェインのレイリー商が収束することとその収束速度を示す。さらに、その応用として、正則1コチェインおよび組合せ論的周期行列の収束速度に関する評価を得る。
+                $$
+                が、メッシュサイズ $\eta$ を0に近づけるとき、連続の理論での値1にどの速さで収束するかを調べた。Cauchy–Schwarzの不等式を用いた従来の証明では、線形オーダー
+                $$
+                    \big|\rho_{i\bigstar}(\sigma_j^n) - 1\big| = O\big(\eta(K_n)\big)
+                $$
+                しか得られなかった。
+
+                </p>
+                <p>
+
+                AI for Mathematicsの取り組みとして、この証明をAIに評価させた。AIは、レイリー商の1からのずれが本来は近似誤差の2乗の量であるにもかかわらず、Cauchy–Schwarzの不等式でこの情報を捨てている点を指摘し、別の証明の方針を示した。その方針に沿って、2乗オーダー
+                $$
+                    \big|\rho_{i\bigstar}(\sigma_j^n) - 1\big| = O\big(\eta(K_n)^{\color{red}{2}}\big)
+                $$
+                を得た。これにより、正則1コチェインおよび組合せ論的周期行列の収束のオーダーも、$O(\eta^{1/2})$ から $O(\eta)$ に改善された。
+
+                </p>
+                <p>
+
+                AIが示したのは着想と証明の骨格であり、詳細の検証と確定は専門家である著者自身が行った。何をAIが提案し、何を著者が検証したのかを分けて記録している。
 
                 </p>
                 <div class="tags">
@@ -826,6 +844,10 @@ A5 --&gt; A1
 
                     <span>
                         combinatorial period matrices
+                    </span>
+
+                    <span>
+                        AI for Mathematics
                     </span>
 
                 </div>
